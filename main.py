@@ -22,7 +22,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello_world():
-    return jsonify({'message': 'Hello from Flask!'})
+    return jsonify({'message': 'Hello from CLIServer!'})
 
 
 def configLogger(qlog):
@@ -69,7 +69,7 @@ if __name__ == '__main__':
     flask_thread.daemon = True
     flask_thread.start()
 
-
+    # Time to the local TCP socket
     tcp_port=8888
     tcps = TCPServer(port=tcp_port)
     server = loop.create_server(lambda: tcps, '127.0.0.1', tcp_port)

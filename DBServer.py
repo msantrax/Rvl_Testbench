@@ -64,8 +64,6 @@ class DBServer:
     #         '''
 
 
-
-
     def __init__(self, qlog=None):
 
         self.configLogger(qlog)
@@ -74,8 +72,7 @@ class DBServer:
         self.init_connection()
         self.metadata = MetaData()
         self.tables = dict()
-        logger.info("Books connection done")
-
+        logger.info("The DB Server is up")
 
 
     def init_connection(self, dbname='books1', hostaddr='192.168.15.138', hostport='5432'):
